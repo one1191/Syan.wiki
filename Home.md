@@ -1,6 +1,6 @@
 윈노트 저장을 위한 임시 .
 
-IntelliJ Crack : https://blog.naver.com/adonise007/221477270888
+IntelliJ Crack : https://blog.naver.com/adonise007/221477270888<br>
 Spring Boot + React Setting 참고 
  - https://github.com/search?l=Java&o=desc&q=springboot+react&s=stars&type=Repositories **(Setting Sample File List)**
  - https://handcoding.tistory.com/168 **(Node js, Webpack, Rest API에 대한 사용 가능성?)**
