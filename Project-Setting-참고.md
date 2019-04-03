@@ -34,4 +34,6 @@ Docker + Nginx + ETC Setting
 Github 사용법 : https://meetup.toast.com/posts/106
  <br/><br/> 
 
+yaml 사용법 : https://jojoldu.tistory.com/267?category=635883
+ <br/><br/> 
 
